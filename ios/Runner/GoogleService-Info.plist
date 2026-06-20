@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>101083903381-snk7u6neiavam8rseg9e853ouhshhoa9.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.101083903381-snk7u6neiavam8rseg9e853ouhshhoa9</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>101083903381-g83bh8dleonogddjqu09l33v4ioi9kn8.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAoyhMhhvLhtNfnl29PMH2yD3s2UXJLdLg</string>
+	<key>GCM_SENDER_ID</key>
+	<string>101083903381</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.dev.jecpo</string>
+	<key>PROJECT_ID</key>
+	<string>jecpo-6ebac</string>
+	<key>STORAGE_BUCKET</key>
+	<string>jecpo-6ebac.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:101083903381:ios:da88f9f6f01eddd648729c</string>
+</dict>
+</plist>

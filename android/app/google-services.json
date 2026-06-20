@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "101083903381",
+    "project_id": "jecpo-6ebac",
+    "storage_bucket": "jecpo-6ebac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101083903381:android:b1003a6d49586e3a48729c",
+        "android_client_info": {
+          "package_name": "com.dev.jecpo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "101083903381-g83bh8dleonogddjqu09l33v4ioi9kn8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.dev.jecpo",
+            "certificate_hash": "0fc251fa8930bd79061495e977be8c309426750e"
+          }
+        },
+        {
+          "client_id": "101083903381-llpbnefnrl3urugj1d2ghp2dtsb27imq.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcuUKegxkQYDxwE6YONiDYYDtadhcMOOg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "101083903381-llpbnefnrl3urugj1d2ghp2dtsb27imq.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "101083903381-snk7u6neiavam8rseg9e853ouhshhoa9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.dev.jecpo"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">JECPO</string>
+    <string name="facebook_app_id">494498306953687</string>
+    <string name="fb_login_protocol_scheme">fb494498306953687</string>
+    <string name="facebook_client_token">f3f02ff9517f937c4b51a01b62860a8c</string>
+</resources>
